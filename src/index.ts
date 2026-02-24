@@ -38,7 +38,7 @@ export type StripUndefined<T extends Record<string, any>> = {
  *
  * @example
  * ```ts
- * import { stripUndefined } from "strip-undefined"
+ * import { stripUndefined } from "strip-undefined-values"
  *
  * stripUndefined({ name: "Tomas", age: undefined, active: true })
  * // => { name: "Tomas", active: true }

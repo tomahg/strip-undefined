@@ -1,5 +1,5 @@
 {
-  "name": "strip-undefined",
+  "name": "strip-undefined-values",
   "version": "1.0.0",
   "description": "Remove undefined properties from an object. Fully typed. Zero dependencies.",
   "type": "module",
@@ -34,11 +34,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/tomahg/strip-undefined"
+    "url": "https://github.com/tomahg/strip-undefined-values"
   },
-  "homepage": "https://github.com/tomahg/strip-undefined#readme",
+  "homepage": "https://github.com/tomahg/strip-undefined-values#readme",
   "bugs": {
-    "url": "https://github.com/tomahg/strip-undefined/issues"
+    "url": "https://github.com/tomahg/strip-undefined-values/issues"
   },
   "engines": {
     "node": ">=14"

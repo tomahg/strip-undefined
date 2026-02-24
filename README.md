@@ -1,11 +1,11 @@
-# strip-undefined
+# strip-undefined-values
 
 Remove `undefined` values from an object before sending to APIs, databases, or serializers.
 
 Zero dependencies. Fully typed. Tiny. Shallow.
 
 ```ts
-import { stripUndefined } from "strip-undefined"
+import { stripUndefined } from "strip-undefined-values"
 
 stripUndefined({ name: "Tomas", age: undefined, active: true })
 // => { name: "Tomas", active: true }
@@ -16,15 +16,15 @@ stripUndefined({ name: "Tomas", age: undefined, active: true })
 ## Installation
 
 ```bash
-npm install strip-undefined
+npm install strip-undefined-values
 ```
 
 ```bash
-pnpm add strip-undefined
+pnpm add strip-undefined-values
 ```
 
 ```bash
-yarn add strip-undefined
+yarn add strip-undefined-values
 ```
 
 ---
@@ -65,7 +65,7 @@ This is intentionally conservative — the type is stricter than runtime so you 
 You can also use `StripUndefined<T>` standalone as a utility type:
 
 ```ts
-import type { StripUndefined } from "strip-undefined"
+import type { StripUndefined } from "strip-undefined-values"
 ```
 
 ---
@@ -122,7 +122,7 @@ const formData = stripUndefined({
 
 | Approach | Typed? | Deps | Deep? | Mutates? |
 | --- | --- | --- | --- | --- |
-| **`strip-undefined`** | **Yes** | **0** | No | No |
+| **`strip-undefined-values`** | **Yes** | **0** | No | No |
 | `lodash.omitBy` | Partial | 1 | No | No |
 | `Object.fromEntries(…filter…)` | No | 0 | No | No |
 | `remove-undefined-objects` | No | 1+ | Yes | No |
