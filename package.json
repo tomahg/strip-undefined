@@ -44,8 +44,8 @@
     "node": ">=14"
   },
   "scripts": {
-    "build": "tsc && tsc --module commonjs --outDir dist/cjs --declaration false && mv dist/cjs/index.js dist/index.cjs && rm -rf dist/cjs",
-    "clean": "rm -rf dist",
+    "build": "tsc && tsc --module commonjs --outDir dist/cjs --declaration false && node -e \"fs.renameSync('dist/cjs/index.js','dist/index.cjs')\" && node -e \"fs.rmSync('dist/cjs',{recursive:true})\"",
+    "clean": "node -e \"fs.rmSync('dist',{recursive:true,force:true})\"",
     "test": "vitest run",
     "test:watch": "vitest",
     "prepublishOnly": "npm run build"
