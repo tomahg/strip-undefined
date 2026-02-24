@@ -1,0 +1,57 @@
+{
+  "name": "strip-undefined",
+  "version": "1.0.0",
+  "description": "Remove undefined properties from an object. Fully typed. Zero dependencies.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "keywords": [
+    "strip",
+    "undefined",
+    "remove undefined",
+    "omit undefined",
+    "clean object",
+    "filter undefined",
+    "sanitize object",
+    "api payload",
+    "typescript",
+    "utility",
+    "zero-dependency"
+  ],
+  "author": "Tomas",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tomahg/strip-undefined"
+  },
+  "homepage": "https://github.com/tomahg/strip-undefined#readme",
+  "bugs": {
+    "url": "https://github.com/tomahg/strip-undefined/issues"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "scripts": {
+    "build": "tsc && tsc --module commonjs --outDir dist/cjs --declaration false && mv dist/cjs/index.js dist/index.cjs && rm -rf dist/cjs",
+    "clean": "rm -rf dist",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "vitest": "^3.0.0"
+  }
+}
