@@ -34,7 +34,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/tomahg/strip-undefined-values"
+    "url": "git+https://github.com/tomahg/strip-undefined-values.git"
   },
   "homepage": "https://github.com/tomahg/strip-undefined-values#readme",
   "bugs": {
