@@ -75,10 +75,8 @@ import type { StripUndefined } from "strip-undefined-values"
 ### API payloads / PATCH requests
 
 ```ts
-await fetch("/api/user", {
-  method: "PATCH",
-  body: JSON.stringify(stripUndefined({ name, email, age }))
-})
+const body = stripUndefined({ name: "Tomas", email: "user@example.com", age: undefined })
+// => { name: "Tomas", email: "user@example.com" }
 ```
 
 ### Query parameters

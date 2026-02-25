@@ -47,10 +47,8 @@ export type StripUndefined<T extends Record<string, any>> = {
  * @example
  * ```ts
  * // Safe for API payloads
- * await fetch("/api/user", {
- *   method: "PATCH",
- *   body: JSON.stringify(stripUndefined({ name, email, age }))
- * })
+ * const payload = JSON.stringify(stripUndefined({ name, email, age }))
+ * // age is omitted from the payload if undefined
  * ```
  *
  * @see {@link StripUndefined} for the companion utility type

@@ -1,6 +1,6 @@
 {
   "name": "strip-undefined-values",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Remove undefined properties from an object. Fully typed. Zero dependencies.",
   "type": "module",
   "main": "./dist/index.cjs",
